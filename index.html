@@ -1005,7 +1005,7 @@ html:has(dialog.case[open]){overflow:hidden}
     linear-gradient(180deg,#1B1C1B,#0C0D0C);
   display:grid;place-items:center;
 }
-.photo svg{width:52%;height:52%;stroke:var(--accent);fill:none;stroke-width:1.2;opacity:.8}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:center 38%;display:block}
 .tools{display:flex;flex-wrap:wrap;gap:var(--s8)}
 .tool{
   padding:6px 14px;border-radius:var(--radius-full);border:1px solid var(--border);
@@ -2318,7 +2318,7 @@ html:has(dialog.case[open]){overflow:hidden}
 
   <!-- ==========================================================================
        SEÇÃO 08: SOBRE
-       TROQUE a foto: substitua o <span class="photo"> por <img src="sua-foto.jpg" ...>
+       Foto: assets/marcelo-palumbo.jpg (recorte quadrado, exibido em círculo)
        ========================================================================== -->
   <section class="section" id="sobre">
     <div class="container about-grid">
@@ -2327,8 +2327,7 @@ html:has(dialog.case[open]){overflow:hidden}
         <span class="photo-dot"></span>
         <span class="photo-ring b"></span>
         <div class="photo">
-          <!-- Espaço da foto: troque o SVG por <img src="foto.jpg" alt="Marcelo Palumbo" loading="lazy" width="300" height="300"> -->
-          <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>
+          <img src="assets/marcelo-palumbo.jpg" alt="Marcelo Palumbo, designer e desenvolvedor web" width="300" height="300" loading="lazy" decoding="async">
         </div>
       </div>
 
